@@ -1,0 +1,6 @@
+common: &c {pretrained: ResNet18_Weights.IMAGENET1K_V1, lr: 1.0e-4, lr_backbone: 3.0e-5, weight_decay: 1.0e-4,
+  batch: 32, dropout: 0.1, chunk: 20, prefix: 10, dim_model: 256, n_heads: 8, dim_ff: 1024, enc_layers: 4,
+  vae_layers: 2, kl_weight: 10.0, hidden: 512, warmup: 200, grad_clip: 10.0}
+act: {<<: *c, kind: act}
+bc: {<<: *c, kind: bc}
+state_only: {<<: *c, kind: state_only}
