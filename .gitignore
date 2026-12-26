@@ -1,0 +1,15 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/
+runs/
+bags/
+*.pt
+*.safetensors
+*.mp4
+CHECKPOINT.md
+PROJECT_EXPLAINER.md
+ManipulationAI_Master_Prompt.md
