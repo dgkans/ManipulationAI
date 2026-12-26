@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from .evaluate import paired, summarise
 
-LABEL = {"expert": "Expert (privileged)", "bc": "One-step BC", "act": "ACT"}
+LABEL = {"expert": "Expert (privileged)", "bc": "One-step BC", "act": "ACT", "bc_s1": "One-step BC, seed 1", "act_s1": "ACT, seed 1"}
 COLOR = {"expert": "#666666", "bc": "#f47230", "act": "#257de0"}
 COND = {"id": "In distribution", "position": "Unseen position", "color": "Blue cube"}
 INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
@@ -42,11 +42,11 @@ def tables(rows):
                        f"{s['forbidden_contact']} | {s['success_time_s_median'] or '–'} |")
         out.append("")
     out += ["### Matched pairs, ACT against one-step BC", "",
-            "| Condition | Both | ACT only | BC only | Neither | Exact McNemar p |", "|---|---|---|---|---|---|"]
-    for c in conds:
-        a, b = ({r["episode"]: r["success"] for r in g[n, c]} for n in ("act", "bc"))
+            "| Condition | Training seed | Both | ACT only | BC only | Neither | Exact McNemar p |", "|---|---|---|---|---|---|---|"]
+    for c, (x, y, seed) in [(c, k) for c in conds for k in (("act", "bc", 0), ("act_s1", "bc_s1", 1)) if (k[0], c) in g]:
+        a, b = ({r["episode"]: r["success"] for r in g[n, c]} for n in (x, y))
         p = paired(a, b)
-        out.append(f"| {COND[c]} | {p['both']} | {p['wins']} | {p['losses']} | {p['neither']} | {p['mcnemar_p']:.3g} |")
+        out.append(f"| {COND[c]} | {seed} | {p['both']} | {p['wins']} | {p['losses']} | {p['neither']} | {p['mcnemar_p']:.3g} |")
     return "\n".join(out) + "\n"
 
 

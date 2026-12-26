@@ -129,8 +129,8 @@ class PickPlaceEnv:
         def mark(k, cond):
             if cond and ev[k] is None:
                 ev[k] = now
-        mark("reach", dist < 0.025)
         both = left and right
+        mark("reach", dist < 0.025 or both)
         mark("grasp", both)
         if ev["grasp"] is None:
             self.pushed = max(self.pushed, float(np.linalg.norm(cube[:2] - self.start_xy)))
