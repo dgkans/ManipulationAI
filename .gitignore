@@ -13,3 +13,6 @@ bags/
 CHECKPOINT.md
 PROJECT_EXPLAINER.md
 ManipulationAI_Master_Prompt.md
+ros/build/
+ros/install/
+ros/log/
