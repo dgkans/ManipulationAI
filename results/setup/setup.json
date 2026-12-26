@@ -1,0 +1,61 @@
+{
+ "host": {
+  "python": "3.12.3",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13420H",
+  "mem_total": "7971600 kB",
+  "mem_available": "2126604 kB"
+ },
+ "versions": {
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "torchcodec": "0.17.0",
+  "mujoco": "4.2.0",
+  "lerobot": "0.7.1",
+  "datasets": "5.2.0",
+  "numpy": "2.5.5",
+  "av": "15.1.0"
+ },
+ "torch": {
+  "device": "cuda",
+  "cuda_build": "13.2",
+  "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "vram_mib": 8123,
+  "capability": [
+   12,
+   0
+  ],
+  "bf16": true,
+  "fwd_bwd_ms": 43.6,
+  "grads_finite": true,
+  "peak_mib": 288
+ },
+ "render": {
+  "gl_renderer": "D3D12 (NVIDIA GeForce RTX 5050 Laptop GPU)",
+  "shape": [
+   180,
+   240,
+   3
+  ],
+  "dtype": "uint8",
+  "red_px": 99,
+  "blue_px": 218,
+  "black_background_on_top": true,
+  "mean_abs_diff": 4.493171296296296
+ },
+ "roundtrip": {
+  "counts": true,
+  "features": true,
+  "schema": true,
+  "finite": true,
+  "action_bounds": true,
+  "chunks_stay_in_episode": true,
+  "lerobot_chunks_match": true,
+  "stats_match_rows": true,
+  "replay_outcome": true,
+  "replay_state": true,
+  "replay_cube": true,
+  "video_psnr_above_30": true
+ },
+ "passed": true
+}

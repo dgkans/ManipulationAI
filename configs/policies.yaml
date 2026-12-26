@@ -2,5 +2,7 @@ common: &c {pretrained: ResNet18_Weights.IMAGENET1K_V1, lr: 1.0e-4, lr_backbone:
   batch: 32, dropout: 0.1, chunk: 20, prefix: 10, dim_model: 256, n_heads: 8, dim_ff: 1024, enc_layers: 4,
   vae_layers: 2, kl_weight: 10.0, hidden: 512, warmup: 200, grad_clip: 10.0}
 act: {<<: *c, kind: act}
-bc: {<<: *c, kind: bc}
-state_only: {<<: *c, kind: state_only}
+# Dropout off for the baseline: its two-episode overfit check failed with 0.1 (runs/overfit2_bc) and it regressed
+# the commands far more precisely without it (runs/overfit2_bc_nodrop).
+bc: {<<: *c, kind: bc, dropout: 0.0}
+state_only: {<<: *c, kind: state_only, dropout: 0.0}

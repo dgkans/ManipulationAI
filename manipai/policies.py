@@ -111,7 +111,7 @@ class PolicyRunner:
         if self.image_mode == "blank":
             img = img * 0
         elif self.image_mode == "swapped":  # start frame of a different layout, set by the caller
-            img = self.bank
+            img = img if self.bank is None else self.bank  # None only during warm-up
         x = torch.from_numpy(img.copy()).permute(2, 0, 1).to(self.device).float() / 255
         return self.pre({IMG: x, STATE: torch.from_numpy(obs["state"].copy())})
 
