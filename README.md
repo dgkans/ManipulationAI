@@ -11,7 +11,7 @@ where BC scored 0. Neither handles new positions well: ACT succeeded in 10 and 1
 ![Simulation: expert, one-step BC and ACT from the same start state](results/demo_first_unseen/preview.gif)
 
 *Simulation. First scene of the held-out unseen-position split, chosen by index. The clip plays at original speed, showing every
-second frame. `original_speed.mp4` next to it has every frame.*
+second frame. `manipai demo` also writes `original_speed.mp4` with every frame; videos are not kept in Git.*
 
 ## Held-out results
 
