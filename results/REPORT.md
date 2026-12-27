@@ -140,6 +140,9 @@ the next episode succeeded after a restart. Data: [ros.json](ros.json), [ros_idl
 **Verified locally:** setup check, preview, expert, data collection and audit, replay, training and resume, evaluation, report, demo and ROS run. All 48 tests pass, with
 the GPU and with it hidden.
 
-**Not verified:** the GitHub CI workflow has never run, and installation from the lock file was not tried in a fresh environment.
+**Fresh install:** a clean clone with a new virtual environment installed from the lock file with identical versions. The 48 tests, setup check and a short collect, train,
+evaluate and replay pass ran there. This was on the same laptop, with pip and the ResNet18 weights already cached, so it does not cover another machine.
+
+**Not verified:** the GitHub CI workflow has never run.
 
 **Open:** the source of the rollout variation, and the licence for the code written here.
