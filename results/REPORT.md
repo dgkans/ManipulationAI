@@ -143,6 +143,7 @@ the GPU and with it hidden.
 **Fresh install:** a clean clone with a new virtual environment installed from the lock file with identical versions. The 48 tests, setup check and a short collect, train,
 evaluate and replay pass ran there. This was on the same laptop, with pip and the ResNet18 weights already cached, so it does not cover another machine.
 
-**Not verified:** the GitHub CI workflow has never run.
+**GitHub CI:** the test suite passed on a hosted Linux machine without a GPU, for commits `f5ffc1d` and `fef585d`. It installs the main packages at fixed versions but does not use
+the lock file, and it does not cover training, the reported results or ROS 2.
 
 **Open:** the source of the rollout variation.

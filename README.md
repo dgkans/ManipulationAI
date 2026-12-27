@@ -184,7 +184,7 @@ The simulator waits up to 1 s for a chunk. This shows integration and fault hand
 - BC checkpoints were compared at two points (18/60 at 5,000 updates, 17/60 at 10,000). It received less tuning than ACT.
 - Contacts are soft. In the ACT failure above, a finger pressed the cube about 10 mm into the table.
 - Development and test scenes come from the same generator. Test scenes were used once.
-- The [CI workflow](.github/workflows/ci.yml) has not run on GitHub. The same tests passed locally with the GPU hidden and software rendering.
+- The [CI workflow](.github/workflows/ci.yml) passes on GitHub, without a GPU. It covers the tests only, not training or the reported results, and it does not install from the lock file.
 - By default Mesa rendered on the CPU here (133 ms per frame). The package selects its D3D12 driver under WSL, which uses the GPU.
 
 ## Licences
