@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=71"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "manipai"
 version = "0.1.0"
 description = "Simulated camera-based pick and place: one-step behavior cloning vs ACT"
 requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 dependencies = ["mujoco==4.2.0", "lerobot[dataset]==0.7.1", "matplotlib", "imageio", "imageio-ffmpeg"]
 [project.optional-dependencies]
 dev = ["pytest"]

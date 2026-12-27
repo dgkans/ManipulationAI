@@ -145,4 +145,4 @@ evaluate and replay pass ran there. This was on the same laptop, with pip and th
 
 **Not verified:** the GitHub CI workflow has never run.
 
-**Open:** the source of the rollout variation, and the licence for the code written here.
+**Open:** the source of the rollout variation.

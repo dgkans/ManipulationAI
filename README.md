@@ -189,6 +189,7 @@ The simulator waits up to 1 s for a chunk. This shows integration and fault hand
 
 ## Licences
 
+The code written here is Copyright 2026 Gaurav Desai and licensed under [Apache-2.0](LICENSE). Third-party parts keep their own licences:
+
 Panda model: Apache-2.0 ([text](assets/franka_emika_panda/LICENSE)). LeRobot: Apache-2.0. MuJoCo: Apache-2.0. PyTorch and torchvision: BSD-3-Clause.
-The ResNet18 weights were trained on ImageNet, which has its own terms. No licence has been chosen for the code written here.
-Exact versions are in [requirements.lock.txt](requirements.lock.txt).
+The ResNet18 weights were trained on ImageNet, which has its own terms. Exact versions are in [requirements.lock.txt](requirements.lock.txt).
