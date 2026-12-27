@@ -3,6 +3,8 @@
 A simulated Panda arm learns to put a cube in a bin from 200 scripted demonstrations. The learned policies see one fixed RGB
 camera and the robot's own joint and gripper readings. They are scored by driving the arm in closed loop.
 
+[Final report](results/REPORT.md)
+
 **Result.** On cube positions like those in training, ACT placed the cube in 30 of 30 held-out scenes with each of two
 training seeds; one-step behavior cloning (BC) managed 19 and 27. ACT mostly survived a change of cube colour (27 and 22 of 30),
 where BC scored 0. Neither handles new positions well: ACT succeeded in 10 and 11 of 30 scenes, all but one of them within
