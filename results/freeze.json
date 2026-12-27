@@ -1,0 +1,65 @@
+{
+ "policies": {
+  "bc": {
+   "path": "runs/bc_s0/step005000.pt",
+   "prefix": null,
+   "sha256": "be537d30ba2b48a140c5d06ac53d06f1a01e607d9b1e1520bf9c735b12a56942"
+  },
+  "act": {
+   "path": "runs/act_s0/last.pt",
+   "prefix": 20,
+   "sha256": "e24c78ab8f716a0dbdb6cec9677827ad6be7813fd52c123618461509fd06839d"
+  },
+  "bc_s1": {
+   "path": "runs/bc_s1/step005000.pt",
+   "prefix": null,
+   "sha256": "e5581e78863c501779d73cb00582c097c0750094f5d7b1f6d1bd83280d0d05da"
+  },
+  "act_s1": {
+   "path": "runs/act_s1/last.pt",
+   "prefix": 20,
+   "sha256": "d336b574a800ea46bd8da9695f02c1819e5fc4f22efc55c540df46075a235ede"
+  }
+ },
+ "splits": {
+  "test_id": "7c360c187a50fbd6c46adf40aa6de42ecbd871bc7553e70e9755233f4815a0ee",
+  "test_position": "06f13b57928458e3e74c7a4485c9510db90bcc69edc0f135e13f7316136c8072",
+  "test_color": "b50a82471d78c10a749083c9751c4fd70254d57fea53c0a575df21961c1d12bc"
+ },
+ "config_hash": "92b8e78e7cd42e28e70ca3f79e1a6a63dda0080af0ac2da5b843b0eba78e7d3e",
+ "success": {
+  "lift_height": 0.04,
+  "settle_s": 0.5,
+  "settle_speed": 0.02,
+  "gripper_clear": 0.04
+ },
+ "deadline_s": 12.0,
+ "code": {
+  "assets/franka_emika_panda/hand.xml": "d2a6539d0fd7c55c75c14f11c78f04505ee33f31d93e6112e3ad7120e5ee786a",
+  "assets/franka_emika_panda/mjx_hand.xml": "cf1d16467d4bd5c69f77cdcc5af2e7e1ad957416661f20d3c4029b73622b4068",
+  "assets/franka_emika_panda/mjx_panda.xml": "0584e8f5e30a6b33125a9aeb6f03756490ad9fa0883563d1a24e6b8647662843",
+  "assets/franka_emika_panda/mjx_panda_nohand.xml": "744cdcbd5ecb9ea944247e5f3e2630cbca00765643f03c27fec8acfbf461cc10",
+  "assets/franka_emika_panda/mjx_scene.xml": "f44dbff11270469ba74bef5ee4349d8e483f85d1c0c1e7883fc84aabb73be3f5",
+  "assets/franka_emika_panda/mjx_single_cube.xml": "333997ddcb065ff94871247fb2b96e1847119549bfba7a6db645fdb6cdc5199b",
+  "assets/franka_emika_panda/panda.xml": "c047a49f3c770ff2393e2a74f7e0fbd9d99080a305407254f8ff53ac053cde3b",
+  "assets/franka_emika_panda/panda_nohand.xml": "f05c9674dbc6081c8f096133d8537bdd977f87ec8eeb6264a77a9295ae88af09",
+  "assets/franka_emika_panda/scene.xml": "d3933265c01e4301f192163364b2389013c283a9b1645ab158da8a5d837789a7",
+  "configs/default.yaml": "837fce52e0100f4f533431760d30514dffc7ff3182f7d93b90aa2abbf344afc1",
+  "configs/manifest.json": "35242f8ff9a567682d8f6eb6b81e4fb56507165b0902aec4ec8387050c97d4cc",
+  "configs/policies.yaml": "4d0de35c04be8f53ed6f5e3888e84df67eda21918bce5d717e5f26660d9a9162",
+  "manipai/__init__.py": "226d80c6e1a964eaacd7f8f1b21b49fae8dfe53a061fe5e7052005ce92e0500e",
+  "manipai/cli.py": "61eb62386ee1c86371b1257b72429e1013512675972fa75cfbc6ca0dc1be1361",
+  "manipai/config.py": "b88019d2391b5d8830c5899aa5c5b48aa34abfc5f8121b31f702751866c2b5e4",
+  "manipai/data.py": "eb46a60ac57bdd270678e1bded23ba30ef5ec2ff3a12041fc2a81f3954388a97",
+  "manipai/env.py": "2c993cf37c2f270e4031a16b43f721b6b2141cd9ccbe8faed802b46543b6b581",
+  "manipai/evaluate.py": "11e62489340800781b220480bd7a65e139d7fc46aa10df2c7b05bd275a5b6db5",
+  "manipai/expert.py": "7c97fc711244c3df576ddc3df1f38b723d57408af5f511e665c45ab4eac1cdda",
+  "manipai/manifest.py": "15b370517a77eb7d83abf9f9fd84e448bbd7812e35added040482f2f416dc953",
+  "manipai/policies.py": "9ae3406304babe0542b90f54e788909231320e1bb9a7c5cc025291d1d24b71bc",
+  "manipai/report.py": "6df9f89fa3be528533c1ab56a199cad771501948fa747b33fa7994622a43d97f",
+  "manipai/rollout.py": "e5db84d4e7587e962bd95a9bffda5a913806ab09f2cd4846d56be3b715c232b5",
+  "manipai/scene.py": "6729091e3e35c9bd390c5bb194b1a2c0aa96612356d6f0a2dce417525d6d0824",
+  "manipai/train.py": "af5122f408609f1f85b38fd0f4f022ff9c32cfe58fee306ace5aed668b891d8f"
+ },
+ "dependencies_sha256": "9579154e2f10f78aa7ebd45444a62634720f7879be03c47dca4ce385fbf12221"
+}

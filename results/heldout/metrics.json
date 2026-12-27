@@ -1,0 +1,561 @@
+{
+ "expert/id": {
+  "n": 30,
+  "success": 30,
+  "rate": 1.0,
+  "wilson95": [
+   0.886,
+   1.0
+  ],
+  "reach": 30,
+  "grasp": 30,
+  "lift": 30,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 0,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.6,
+  "outcomes": {
+   "success": 30
+  },
+  "sim_s": 137.9,
+  "wall_s": 3.3,
+  "infer_ms_p50_p95": null,
+  "loop_ms_p50_p95": [
+   2.04,
+   3.97
+  ],
+  "render_ms_p50_p95": [
+   0.0,
+   0.0
+  ],
+  "missed_100ms_deadlines": 1,
+  "control_steps": 1379
+ },
+ "expert/position": {
+  "n": 30,
+  "success": 30,
+  "rate": 1.0,
+  "wilson95": [
+   0.886,
+   1.0
+  ],
+  "reach": 30,
+  "grasp": 30,
+  "lift": 30,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 0,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 5.2,
+  "outcomes": {
+   "success": 30
+  },
+  "sim_s": 155.4,
+  "wall_s": 3.2,
+  "infer_ms_p50_p95": null,
+  "loop_ms_p50_p95": [
+   2.03,
+   3.58
+  ],
+  "render_ms_p50_p95": [
+   0.0,
+   0.0
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1554
+ },
+ "expert/color": {
+  "n": 30,
+  "success": 30,
+  "rate": 1.0,
+  "wilson95": [
+   0.886,
+   1.0
+  ],
+  "reach": 30,
+  "grasp": 30,
+  "lift": 30,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 0,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.5,
+  "outcomes": {
+   "success": 30
+  },
+  "sim_s": 136.8,
+  "wall_s": 3.0,
+  "infer_ms_p50_p95": null,
+  "loop_ms_p50_p95": [
+   2.07,
+   4.04
+  ],
+  "render_ms_p50_p95": [
+   0.0,
+   0.0
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1368
+ },
+ "bc/id": {
+  "n": 30,
+  "success": 19,
+  "rate": 0.6333333333333333,
+  "wilson95": [
+   0.455,
+   0.781
+  ],
+  "reach": 20,
+  "grasp": 20,
+  "lift": 19,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 11,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.2,
+  "outcomes": {
+   "success": 19,
+   "no_reach": 10,
+   "no_lift": 1
+  },
+  "sim_s": 211.9,
+  "wall_s": 40.8,
+  "infer_ms_p50_p95": [
+   5.52,
+   13.38
+  ],
+  "loop_ms_p50_p95": [
+   18.15,
+   27.03
+  ],
+  "render_ms_p50_p95": [
+   10.93,
+   13.92
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 2119
+ },
+ "bc/position": {
+  "n": 30,
+  "success": 0,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.114
+  ],
+  "reach": 0,
+  "grasp": 0,
+  "lift": 0,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 30,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": null,
+  "outcomes": {
+   "no_reach": 30
+  },
+  "sim_s": 360.0,
+  "wall_s": 66.7,
+  "infer_ms_p50_p95": [
+   5.57,
+   14.15
+  ],
+  "loop_ms_p50_p95": [
+   17.52,
+   25.27
+  ],
+  "render_ms_p50_p95": [
+   10.35,
+   12.56
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 3600
+ },
+ "bc/color": {
+  "n": 30,
+  "success": 0,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.114
+  ],
+  "reach": 0,
+  "grasp": 0,
+  "lift": 0,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 30,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": null,
+  "outcomes": {
+   "no_reach": 30
+  },
+  "sim_s": 360.0,
+  "wall_s": 60.0,
+  "infer_ms_p50_p95": [
+   5.2,
+   15.79
+  ],
+  "loop_ms_p50_p95": [
+   15.09,
+   25.42
+  ],
+  "render_ms_p50_p95": [
+   8.51,
+   9.61
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 3600
+ },
+ "act/id": {
+  "n": 30,
+  "success": 30,
+  "rate": 1.0,
+  "wilson95": [
+   0.886,
+   1.0
+  ],
+  "reach": 30,
+  "grasp": 30,
+  "lift": 30,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 0,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.61,
+  "outcomes": {
+   "success": 30
+  },
+  "sim_s": 139.8,
+  "wall_s": 23.9,
+  "infer_ms_p50_p95": [
+   11.13,
+   18.8
+  ],
+  "loop_ms_p50_p95": [
+   16.41,
+   24.51
+  ],
+  "render_ms_p50_p95": [
+   12.75,
+   15.21
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1398
+ },
+ "act/position": {
+  "n": 30,
+  "success": 10,
+  "rate": 0.3333333333333333,
+  "wilson95": [
+   0.192,
+   0.512
+  ],
+  "reach": 14,
+  "grasp": 11,
+  "lift": 10,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 20,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 5.3,
+  "outcomes": {
+   "success": 10,
+   "no_reach": 16,
+   "grasp_miss": 3,
+   "no_lift": 1
+  },
+  "sim_s": 292.9,
+  "wall_s": 46.6,
+  "infer_ms_p50_p95": [
+   10.49,
+   20.41
+  ],
+  "loop_ms_p50_p95": [
+   15.41,
+   21.08
+  ],
+  "render_ms_p50_p95": [
+   12.38,
+   14.12
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 2929
+ },
+ "act/color": {
+  "n": 30,
+  "success": 27,
+  "rate": 0.9,
+  "wilson95": [
+   0.744,
+   0.965
+  ],
+  "reach": 28,
+  "grasp": 28,
+  "lift": 27,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 3,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.51,
+  "outcomes": {
+   "success": 27,
+   "no_reach": 2,
+   "no_lift": 1
+  },
+  "sim_s": 161.4,
+  "wall_s": 25.8,
+  "infer_ms_p50_p95": [
+   11.98,
+   21.81
+  ],
+  "loop_ms_p50_p95": [
+   15.28,
+   23.03
+  ],
+  "render_ms_p50_p95": [
+   11.77,
+   13.8
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1614
+ },
+ "bc_s1/id": {
+  "n": 30,
+  "success": 27,
+  "rate": 0.9,
+  "wilson95": [
+   0.744,
+   0.965
+  ],
+  "reach": 30,
+  "grasp": 30,
+  "lift": 27,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 3,
+  "forbidden_contact": 3,
+  "errors": 0,
+  "success_time_s_median": 4.2,
+  "outcomes": {
+   "success": 27,
+   "no_lift": 3
+  },
+  "sim_s": 149.6,
+  "wall_s": 28.6,
+  "infer_ms_p50_p95": [
+   5.2,
+   12.71
+  ],
+  "loop_ms_p50_p95": [
+   18.27,
+   25.98
+  ],
+  "render_ms_p50_p95": [
+   10.61,
+   12.95
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1496
+ },
+ "bc_s1/position": {
+  "n": 30,
+  "success": 3,
+  "rate": 0.1,
+  "wilson95": [
+   0.035,
+   0.256
+  ],
+  "reach": 3,
+  "grasp": 3,
+  "lift": 3,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 27,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.69,
+  "outcomes": {
+   "success": 3,
+   "no_reach": 27
+  },
+  "sim_s": 343.8,
+  "wall_s": 62.5,
+  "infer_ms_p50_p95": [
+   5.32,
+   12.42
+  ],
+  "loop_ms_p50_p95": [
+   17.23,
+   24.78
+  ],
+  "render_ms_p50_p95": [
+   10.51,
+   12.4
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 3438
+ },
+ "bc_s1/color": {
+  "n": 30,
+  "success": 0,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.114
+  ],
+  "reach": 0,
+  "grasp": 0,
+  "lift": 0,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 30,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": null,
+  "outcomes": {
+   "no_reach": 30
+  },
+  "sim_s": 360.0,
+  "wall_s": 59.1,
+  "infer_ms_p50_p95": [
+   5.3,
+   11.65
+  ],
+  "loop_ms_p50_p95": [
+   15.47,
+   21.73
+  ],
+  "render_ms_p50_p95": [
+   8.44,
+   10.55
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 3600
+ },
+ "act_s1/id": {
+  "n": 30,
+  "success": 30,
+  "rate": 1.0,
+  "wilson95": [
+   0.886,
+   1.0
+  ],
+  "reach": 30,
+  "grasp": 30,
+  "lift": 30,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 0,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.6,
+  "outcomes": {
+   "success": 30
+  },
+  "sim_s": 139.6,
+  "wall_s": 23.0,
+  "infer_ms_p50_p95": [
+   10.58,
+   21.51
+  ],
+  "loop_ms_p50_p95": [
+   15.84,
+   23.22
+  ],
+  "render_ms_p50_p95": [
+   12.36,
+   14.12
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1396
+ },
+ "act_s1/position": {
+  "n": 30,
+  "success": 11,
+  "rate": 0.36666666666666664,
+  "wilson95": [
+   0.219,
+   0.545
+  ],
+  "reach": 12,
+  "grasp": 12,
+  "lift": 11,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 19,
+  "forbidden_contact": 1,
+  "errors": 0,
+  "success_time_s_median": 5.1,
+  "outcomes": {
+   "success": 11,
+   "no_reach": 18,
+   "no_lift": 1
+  },
+  "sim_s": 284.7,
+  "wall_s": 44.2,
+  "infer_ms_p50_p95": [
+   10.07,
+   19.25
+  ],
+  "loop_ms_p50_p95": [
+   15.08,
+   21.31
+  ],
+  "render_ms_p50_p95": [
+   12.18,
+   13.88
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 2847
+ },
+ "act_s1/color": {
+  "n": 30,
+  "success": 22,
+  "rate": 0.7333333333333333,
+  "wilson95": [
+   0.556,
+   0.858
+  ],
+  "reach": 24,
+  "grasp": 24,
+  "lift": 22,
+  "drop": 0,
+  "wrong_placement": 0,
+  "timeout": 8,
+  "forbidden_contact": 0,
+  "errors": 0,
+  "success_time_s_median": 4.56,
+  "outcomes": {
+   "success": 22,
+   "no_reach": 6,
+   "no_lift": 2
+  },
+  "sim_s": 198.5,
+  "wall_s": 32.1,
+  "infer_ms_p50_p95": [
+   10.9,
+   25.18
+  ],
+  "loop_ms_p50_p95": [
+   15.69,
+   22.77
+  ],
+  "render_ms_p50_p95": [
+   12.36,
+   13.94
+  ],
+  "missed_100ms_deadlines": 0,
+  "control_steps": 1985
+ }
+}
